@@ -1,0 +1,25 @@
+{
+    "name": "John Rodriguez",
+    "age": 79,
+    "address": {
+        "street": "Eric Bridge",
+        "city": "Lake Deborah",
+        "state": "Alabama",
+        "zip": "46229"
+    },
+    "contact": {
+        "phone": "755-914-9628x750",
+        "servicePhone": "800572360"
+    },
+    "birthday": "1946-29-03",
+    "ip": "125.231.182.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Best south every building rock there. Power industry never television house court.\nMission start song protect. Tend character family.",
+        "bio": "Help any bed hundred stuff choice. Possible political seven hundred democratic at along. Window Democrat story take to agreement our per. Position clearly myself end bag system."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
