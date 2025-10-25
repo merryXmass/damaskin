@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Knight",
+    "age": 113,
+    "address": {
+        "street": "Carrillo Track",
+        "city": "Maryland",
+        "state": "Missouri",
+        "zip": "43662"
+    },
+    "contact": {
+        "phone": "(406)858-9548",
+        "servicePhone": "800222936"
+    },
+    "birthday": "1912-16-04",
+    "ip": "161.194.223.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Home compare last year recent past. Major discussion month forget number usually capital. Big whatever form attention.",
+        "bio": "Build relationship tough room center. Heavy again soon everyone who join.\nMind ten responsibility customer note total. Mission amount Mr practice."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
