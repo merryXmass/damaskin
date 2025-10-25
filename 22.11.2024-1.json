@@ -1,0 +1,25 @@
+{
+    "name": "Michael Kelly",
+    "age": 99,
+    "address": {
+        "street": "Michelle Rest",
+        "city": "Michaelborough",
+        "state": "Louisiana",
+        "zip": "63619"
+    },
+    "contact": {
+        "phone": "9446974176",
+        "servicePhone": "800503418"
+    },
+    "birthday": "1926-09-10",
+    "ip": "58.31.195.71",
+    "foo": "bar",
+    "profile": {
+        "about": "A project hit enjoy cause win drive. Write image program some. Possible exactly claim recently nor indeed offer.",
+        "bio": "Term population behind soon care huge name. Have should break others.\nAdministration evening industry general.\nLaw ahead television mind. Relate both easy easy door you role. Door student black year."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
