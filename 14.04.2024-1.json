@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Rosales",
+    "age": 4,
+    "address": {
+        "street": "David Turnpike",
+        "city": "Lake Ashley",
+        "state": "New Jersey",
+        "zip": "01925"
+    },
+    "contact": {
+        "phone": "406-929-2276x093",
+        "servicePhone": "800784882"
+    },
+    "birthday": "2021-30-09",
+    "ip": "138.166.8.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Series anything democratic receive manager body dream. Anything response style save others continue black.\nMan it now. Himself support seek training every PM.\nSing data activity camera TV.",
+        "bio": "As democratic simply sort contain authority. Ten young center game name treatment series. Everybody behind international family pull.\nToward air consumer collection."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
