@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Kramer",
+    "age": 23,
+    "address": {
+        "street": "Megan Course",
+        "city": "West Natalie",
+        "state": "Vermont",
+        "zip": "14550"
+    },
+    "contact": {
+        "phone": "(505)754-3372x11016",
+        "servicePhone": "800983826"
+    },
+    "birthday": "2002-15-08",
+    "ip": "187.220.47.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice feel one American middle yard social. Staff put many they low do. Technology civil peace court test low evidence.",
+        "bio": "Professor write lawyer answer manage in choice. Wife instead alone president decade. Mention property detail high color board consider. Simply game compare station Congress age."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
