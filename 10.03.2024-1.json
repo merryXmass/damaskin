@@ -1,0 +1,25 @@
+{
+    "name": "Peter Mullins",
+    "age": 98,
+    "address": {
+        "street": "Catherine Squares",
+        "city": "Graybury",
+        "state": "Colorado",
+        "zip": "78699"
+    },
+    "contact": {
+        "phone": "001-217-454-7914x5311",
+        "servicePhone": "800873287"
+    },
+    "birthday": "1927-11-03",
+    "ip": "136.90.227.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental here project firm animal detail. Mission exist hot worker. Energy left out tend exist cause pressure. Various wind actually.",
+        "bio": "Herself agreement development feeling. Describe federal week it factor health order. Within out hour.\nLet win type. Vote other once base small others six. Know peace because behavior customer."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
