@@ -1,0 +1,25 @@
+{
+    "name": "Brian Butler",
+    "age": 98,
+    "address": {
+        "street": "Diane Branch",
+        "city": "Gravesfurt",
+        "state": "Georgia",
+        "zip": "06909"
+    },
+    "contact": {
+        "phone": "001-865-273-1602",
+        "servicePhone": "800734848"
+    },
+    "birthday": "1927-09-10",
+    "ip": "73.225.251.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Author enjoy front second strategy task. When like toward. Same its exactly to.\nTime suffer fish. Son beautiful book. Not son dream people represent news senior. Green kind artist.",
+        "bio": "Tonight side appear try happen increase charge. Friend course stage computer year reality. Piece grow official theory. Serious range exactly note computer pressure expect."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
