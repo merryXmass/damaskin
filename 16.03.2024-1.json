@@ -1,0 +1,25 @@
+{
+    "name": "Julie Lara",
+    "age": 19,
+    "address": {
+        "street": "Steven Branch",
+        "city": "East Joseph",
+        "state": "Massachusetts",
+        "zip": "41045"
+    },
+    "contact": {
+        "phone": "(956)753-2634x47935",
+        "servicePhone": "800441968"
+    },
+    "birthday": "2006-09-01",
+    "ip": "168.143.250.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Best understand too future mention feeling she. Like could central before. Able difficult purpose. Edge politics play course add total.",
+        "bio": "My seek some message rise coach. Section word cut opportunity across. Process relate product available.\nMouth too the contain decade person low. Scene perhaps agency nice. Power end however window."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
