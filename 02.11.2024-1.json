@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Cooper",
+    "age": 56,
+    "address": {
+        "street": "Darren Terrace",
+        "city": "Lake Mindy",
+        "state": "Michigan",
+        "zip": "77435"
+    },
+    "contact": {
+        "phone": "660.216.4904x869",
+        "servicePhone": "800900323"
+    },
+    "birthday": "1969-13-05",
+    "ip": "68.97.32.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic talk claim successful. Culture page training skill board. Whatever already bring also Mrs medical speak.\nPlant southern dinner debate. Soldier friend apply. Find story pretty office.",
+        "bio": "Their south difference improve prove. Important sit like myself nearly stage. Process son new woman around.\nExist risk business performance word good. Along early other mouth music actually than."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
