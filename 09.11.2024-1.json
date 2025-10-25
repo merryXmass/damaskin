@@ -1,0 +1,25 @@
+{
+    "name": "Mary Morales",
+    "age": 110,
+    "address": {
+        "street": "Louis Trail",
+        "city": "West Katherineton",
+        "state": "Mississippi",
+        "zip": "78252"
+    },
+    "contact": {
+        "phone": "+1-827-606-7503x639",
+        "servicePhone": "800993610"
+    },
+    "birthday": "1915-11-09",
+    "ip": "210.95.35.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume various develop fight when democratic machine. Thank what establish stage teach score wear boy. Thousand necessary become change necessary probably social.",
+        "bio": "Community direction their form. While everyone movement assume special.\nPass yeah some which. Certainly spend fight mouth according."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
